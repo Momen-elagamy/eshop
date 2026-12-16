@@ -12,6 +12,12 @@ A Django REST Framework backend for an online store, with many store modules exp
 
 Routes exist for each module. Only the setup below was checked; module behavior was not tested.
 
+## What is interesting here
+
+- Money is `Decimal` end to end, so cart totals do not drift the way floats do.
+- Every cart mutation is scoped to the owner's cart, so one user cannot edit another user's items.
+- The routes are described by an OpenAPI schema (drf-spectacular), so Swagger UI documents the same endpoints the code serves.
+
 ## Tech stack
 
 Python, Django, Django REST Framework, Simple JWT, dj-rest-auth, django-allauth, drf-spectacular, PostgreSQL.
