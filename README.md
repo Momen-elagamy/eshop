@@ -1,5 +1,13 @@
 # E-Shop API
 
+> **Live demo:** <https://momen-demo-eshop.vercel.app>
+>
+> Demo login - Email: `demo@demo.com` | Password: `Demo1234!`
+>
+> Seeded with realistic data so every page has something to show.
+
+
+
 A Django REST Framework backend for an online store, with many store modules exposed under `/api/v1/`.
 
 ## What is in the code
